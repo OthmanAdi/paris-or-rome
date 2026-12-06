@@ -18,7 +18,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir site
-          cp index.html captions.vtt site/
+          cp index.html captions.vtt poster.jpg site/
           gh release download v1 --pattern paris-or-rome.mp4 --dir site
           echo '39a452833954adeee591f75a94c556bb1e25b220e027cde0de8ce49fef6c4c75  site/paris-or-rome.mp4' | sha256sum --check
       - uses: actions/configure-pages@v5
