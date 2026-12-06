@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.650 --> 00:00:04.133
+Paris or Rome? Which city has more two-
+bedroom chalets?
+
+2
+00:00:05.800 --> 00:00:10.792
+Here's an extract from a W3C example.
+Pick a city, and work out the margin.
+
+3
+00:00:18.500 --> 00:00:23.166
+Paris. Follow the two-bedroom row across
+to Chalet. Fifty-two in Paris, forty-
+
+4
+00:00:23.166 --> 00:00:24.003
+three in Rome.
+
+5
+00:00:25.800 --> 00:00:29.747
+Nine more in Paris. That other forty-
+three? It's a Paris apartment.
+
+6
+00:00:32.400 --> 00:00:37.253
+The same page presents these facts twice.
+One table groups both cities. The other
+
+7
+00:00:37.253 --> 00:00:39.470
+layout gives each city its own table.
+
+8
+00:00:43.200 --> 00:00:48.018
+Let's ask the question again, using the
+Markdown returned by Context.dev.
+
+9
+00:00:50.200 --> 00:00:54.919
+This is the actual run. The probe reads
+the city marker, finds the Chalet column,
+
+10
+00:00:54.919 --> 00:00:56.783
+and selects the two-bedroom row.
+
+11
+00:01:00.200 --> 00:01:02.847
+Both layouts give the same answer as the
+source.
+
+12
+00:01:05.600 --> 00:01:10.623
+Now take a local copy. Swap only the two
+city labels. Leave every number where it
+
+13
+00:01:10.623 --> 00:01:10.871
+was.
+
+14
+00:01:13.900 --> 00:01:19.076
+Now Rome wins by nine. The edited copy
+still contains exactly the same words and
+
+15
+00:01:19.076 --> 00:01:21.017
+numbers, with the same counts.
+
+16
+00:01:23.000 --> 00:01:27.296
+A token count would miss that switch.
+Asking which city wins catches it.
+
+17
+00:01:30.000 --> 00:01:33.796
+Synthetic narration by Piper, using the
+Lessac medium voice.
